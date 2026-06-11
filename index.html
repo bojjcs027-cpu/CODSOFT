@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexaFlow — Build What's Next</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Space Grotesk (display) + Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <!-- Phosphor Icons (lightweight icon set) -->
+  <script src="https://unpkg.com/@phosphor-icons/web@2.0.3/src/index.js"></script>
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION BAR
+       Fixed top nav with logo, menu links, and CTA button.
+       JavaScript toggles .nav-open on mobile hamburger click.
+  ============================================================ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+
+      <!-- Logo -->
+      <a href="#home" class="logo" aria-label="NexaFlow Home">
+        <span class="logo-mark">N</span>
+        <span class="logo-text">NexaFlow</span>
+      </a>
+
+      <!-- Desktop navigation links -->
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#about"    class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#contact"  class="nav-link">Contact</a>
+        <a href="#contact"  class="btn btn-nav">Get Started</a>
+      </nav>
+
+      <!-- Mobile hamburger button -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+
+  <!-- ============================================================
+       HERO SECTION
+       Full-height opening section with animated headline,
+       sub-description, and two CTA buttons.
+  ============================================================ -->
+  <section class="hero" id="home">
+    <!-- Decorative animated gradient orbs -->
+    <div class="orb orb-1" aria-hidden="true"></div>
+    <div class="orb orb-2" aria-hidden="true"></div>
+    <div class="orb orb-3" aria-hidden="true"></div>
+
+    <div class="container hero-content">
+      <div class="hero-badge">✦ Trusted by 500+ companies worldwide</div>
+
+      <h1 class="hero-heading">
+        Build products<br />
+        <span class="gradient-text">that move people.</span>
+      </h1>
+
+      <p class="hero-desc">
+        NexaFlow gives your team the tools to design, ship, and scale
+        digital experiences — faster than ever before.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary">Start for free</a>
+        <a href="#services" class="btn btn-ghost">
+          <i class="ph ph-play-circle"></i> See how it works
+        </a>
+      </div>
+
+      <!-- Floating stat chips -->
+      <div class="hero-stats">
+        <div class="stat-chip">
+          <strong>99.9%</strong><span>Uptime SLA</span>
+        </div>
+        <div class="stat-chip">
+          <strong>3×</strong><span>Faster delivery</span>
+        </div>
+        <div class="stat-chip">
+          <strong>500+</strong><span>Integrations</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       ABOUT SECTION
+       Two-column layout: copy on left, visual card on right.
+  ============================================================ -->
+  <section class="about section" id="about">
+    <div class="container about-grid">
+
+      <!-- Left: text -->
+      <div class="about-text reveal">
+        <p class="eyebrow">Who we are</p>
+        <h2 class="section-heading">We obsess over<br />the details you notice.</h2>
+        <p class="body-text">
+          Founded in 2019, NexaFlow is a product infrastructure company
+          helping startups and enterprises build reliable, beautiful digital
+          products. We believe great software isn't just functional — it's
+          something people feel good using every day.
+        </p>
+        <p class="body-text">
+          Our platform unifies design, engineering, and analytics so your
+          team can move as one — with less friction and more focus.
+        </p>
+        <a href="#services" class="btn btn-primary">Explore our platform →</a>
+      </div>
+
+      <!-- Right: visual card -->
+      <div class="about-visual reveal">
+        <div class="about-card">
+          <div class="about-card-stat">
+            <span class="big-number">12K<sup>+</sup></span>
+            <span class="big-label">Active teams</span>
+          </div>
+          <hr class="card-divider" />
+          <ul class="about-points">
+            <li><i class="ph ph-check-circle"></i> ISO 27001 certified security</li>
+            <li><i class="ph ph-check-circle"></i> SOC 2 Type II compliant</li>
+            <li><i class="ph ph-check-circle"></i> 24 / 7 dedicated support</li>
+            <li><i class="ph ph-check-circle"></i> Global edge infrastructure</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SERVICES SECTION
+       Three service cards with icon, title, and description.
+  ============================================================ -->
+  <section class="services section" id="services">
+    <div class="container">
+
+      <div class="section-header reveal">
+        <p class="eyebrow">What we do</p>
+        <h2 class="section-heading">Everything your product needs.</h2>
+        <p class="section-sub">Three core pillars that cover the full lifecycle of building and shipping.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- Service Card 1 -->
+        <article class="service-card reveal">
+          <div class="service-icon-wrap" style="--icon-color: #6c63ff;">
+            <i class="ph ph-palette"></i>
+          </div>
+          <h3 class="service-title">Design System</h3>
+          <p class="service-desc">
+            A living component library that keeps your design and code in
+            perfect sync across every platform and team.
+          </p>
+          <a href="#contact" class="service-link">
+            Learn more <i class="ph ph-arrow-right"></i>
+          </a>
+        </article>
+
+        <!-- Service Card 2 -->
+        <article class="service-card reveal service-card--featured">
+          <div class="service-badge">Most popular</div>
+          <div class="service-icon-wrap" style="--icon-color: #00c4b4;">
+            <i class="ph ph-rocket-launch"></i>
+          </div>
+          <h3 class="service-title">DevOps & CI/CD</h3>
+          <p class="service-desc">
+            Automated pipelines, one-click deployments, and rollback in
+            seconds — so you ship fast without breaking things.
+          </p>
+          <a href="#contact" class="service-link">
+            Learn more <i class="ph ph-arrow-right"></i>
+          </a>
+        </article>
+
+        <!-- Service Card 3 -->
+        <article class="service-card reveal">
+          <div class="service-icon-wrap" style="--icon-color: #f7a733;">
+            <i class="ph ph-chart-line-up"></i>
+          </div>
+          <h3 class="service-title">Analytics & Insights</h3>
+          <p class="service-desc">
+            Real-time dashboards and funnel analysis that tell you exactly
+            where users succeed — and where they don't.
+          </p>
+          <a href="#contact" class="service-link">
+            Learn more <i class="ph ph-arrow-right"></i>
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FEATURES SECTION
+       Alternating feature rows with icon list and visual accent.
+  ============================================================ -->
+  <section class="features section" id="features">
+    <div class="container">
+
+      <div class="section-header reveal">
+        <p class="eyebrow">Why teams choose us</p>
+        <h2 class="section-heading">Built for how modern<br />teams actually work.</h2>
+      </div>
+
+      <div class="features-grid">
+
+        <div class="feature-item reveal">
+          <div class="feature-icon"><i class="ph ph-lightning"></i></div>
+          <div class="feature-body">
+            <h4>Instant previews</h4>
+            <p>Every commit generates a live preview URL. Share it, comment on it, ship it.</p>
+          </div>
+        </div>
+
+        <div class="feature-item reveal">
+          <div class="feature-icon"><i class="ph ph-shield-check"></i></div>
+          <div class="feature-body">
+            <h4>Enterprise-grade security</h4>
+            <p>SSO, RBAC, audit logs, and end-to-end encryption — security built in, not bolted on.</p>
+          </div>
+        </div>
+
+        <div class="feature-item reveal">
+          <div class="feature-icon"><i class="ph ph-plugs-connected"></i></div>
+          <div class="feature-body">
+            <h4>500+ integrations</h4>
+            <p>Connect Slack, GitHub, Figma, Jira, and hundreds more in one click.</p>
+          </div>
+        </div>
+
+        <div class="feature-item reveal">
+          <div class="feature-icon"><i class="ph ph-users-three"></i></div>
+          <div class="feature-body">
+            <h4>Real-time collaboration</h4>
+            <p>See who's editing what, leave comments in context, and resolve reviews faster.</p>
+          </div>
+        </div>
+
+        <div class="feature-item reveal">
+          <div class="feature-icon"><i class="ph ph-globe"></i></div>
+          <div class="feature-body">
+            <h4>Global edge network</h4>
+            <p>Your app is served from 40 edge nodes across 6 continents — sub-100ms everywhere.</p>
+          </div>
+        </div>
+
+        <div class="feature-item reveal">
+          <div class="feature-icon"><i class="ph ph-sliders-horizontal"></i></div>
+          <div class="feature-body">
+            <h4>Fine-grained controls</h4>
+            <p>Feature flags, A/B tests, and staged rollouts — release on your schedule, not luck's.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       CONTACT SECTION
+       Simple contact form with name, email, and message fields.
+  ============================================================ -->
+  <section class="contact section" id="contact">
+    <div class="container contact-wrap">
+
+      <div class="contact-info reveal">
+        <p class="eyebrow">Get in touch</p>
+        <h2 class="section-heading">Let's build something<br />great together.</h2>
+        <p class="body-text">
+          Whether you have a question, want a demo, or are ready to get
+          started — we'd love to hear from you.
+        </p>
+        <div class="contact-details">
+          <div class="contact-detail-item">
+            <i class="ph ph-envelope-simple"></i>
+            <span>hello@nexaflow.io</span>
+          </div>
+          <div class="contact-detail-item">
+            <i class="ph ph-phone"></i>
+            <span>+1 (800) 639-2600</span>
+          </div>
+          <div class="contact-detail-item">
+            <i class="ph ph-map-pin"></i>
+            <span>San Francisco, CA · Remote-first</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">First name</label>
+            <input type="text" id="fname" name="fname" placeholder="Alex" required />
+          </div>
+          <div class="form-group">
+            <label for="lname">Last name</label>
+            <input type="text" id="lname" name="lname" placeholder="Rivera" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Work email</label>
+          <input type="email" id="email" name="email" placeholder="alex@company.com" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us what you're building..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">
+          Send message <i class="ph ph-paper-plane-tilt"></i>
+        </button>
+        <!-- Success message (shown via JS) -->
+        <p class="form-success" id="formSuccess" aria-live="polite"></p>
+      </form>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+       Logo, nav columns, and social media icons.
+  ============================================================ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+
+      <div class="footer-brand">
+        <a href="#home" class="logo" aria-label="NexaFlow Home">
+          <span class="logo-mark">N</span>
+          <span class="logo-text">NexaFlow</span>
+        </a>
+        <p class="footer-tagline">Build products that move people.</p>
+        <!-- Social media icons -->
+        <div class="social-links" aria-label="Social media links">
+          <a href="#" aria-label="Twitter / X" class="social-icon">
+            <i class="ph ph-x-logo"></i>
+          </a>
+          <a href="#" aria-label="LinkedIn" class="social-icon">
+            <i class="ph ph-linkedin-logo"></i>
+          </a>
+          <a href="#" aria-label="GitHub" class="social-icon">
+            <i class="ph ph-github-logo"></i>
+          </a>
+          <a href="#" aria-label="YouTube" class="social-icon">
+            <i class="ph ph-youtube-logo"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <p class="footer-col-title">Product</p>
+          <a href="#services">Design System</a>
+          <a href="#services">DevOps</a>
+          <a href="#services">Analytics</a>
+          <a href="#features">Features</a>
+        </div>
+        <div class="footer-col">
+          <p class="footer-col-title">Company</p>
+          <a href="#about">About</a>
+          <a href="#">Blog</a>
+          <a href="#">Careers</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <p class="footer-col-title">Legal</p>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Settings</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> NexaFlow, Inc. All rights reserved.</p>
+    </div>
+  </footer>
+
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
